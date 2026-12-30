@@ -1,6 +1,6 @@
-# RidgeTalk resort map data
+# ChairMates resort map data
 
-The ski resort maps used by the RidgeTalk app.
+The ski resort maps used by the ChairMates app.
 
 Derived from OpenSkiData / OpenSkiMap.org, © OpenStreetMap contributors, Skimap.org, Who's On First, © Mapterhorn. Made available under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/). This derived database is offered under the same licence.
 
