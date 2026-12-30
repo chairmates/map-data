@@ -7,3 +7,6 @@ Derived from OpenSkiData / OpenSkiMap.org, © OpenStreetMap contributors, Skimap
 Built from the OpenSkiData build of 2026-12-25.
 
 - `maps.tar.gz`: one file per resort, zlib-compressed JSON
+- `resorts.json`: the resort list
+- `resort-countries.json`: each resort's country
+- `resort-websites.json`: each resort's website
